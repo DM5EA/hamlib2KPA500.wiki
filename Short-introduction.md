@@ -43,3 +43,11 @@ Opens the settings windows described below
 
 ### Settings Window
 
+#### Left part
+These sliders define the TRX driving power for the KPA500 per band. The value may vary between 9 and 39 W. If for some reason the TRX power in OPER mode of the KPA500 exceed 39 W (as shown in the main windows) this is the only place to change it. All values are stored in the config file and reed on program start from there.
+
+#### Right part
+These 3 values define the connection to the KPA500 and to the TRX
+####### hamlib Rig ID
+This is a numerical value showing the ID of the TRX taken from the hamlib list. You may get this list using the following command:
+```rigctl -l```

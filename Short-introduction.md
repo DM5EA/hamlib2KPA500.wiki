@@ -31,8 +31,15 @@ This slider controls the minimum fan speed as it can be done in the settings men
 
 #### Buttons
 ###### Oper 
-Sets the KPA500 into OPER mode. THE KPA500 needs to be switched on for this to work. The button turns green if the KPA500 is in OPER mode. The Stby button turns to normal color. Switching to OPER mode on the KPA500 it self will have the same effect.
+Sets the KPA500 into OPER mode. The KPA500 needs to be switched on for this to work. The button turns green if the KPA500 is in OPER mode. The Stby button turns to normal color. Switching to OPER mode on the KPA500 itself will have the same effect.
 ###### Stby 
-Sets the KPA500 into STBY mode. THE KPA500 needs to be switched on for this to work. The button turns yellow if the KPA500 is in STBY mode. The Oper button turns to normal color. Switching to STBY mode on the KPA500 it self will have the same effect.
-  
+Sets the KPA500 into STBY mode. The KPA500 needs to be switched on for this to work. The button turns yellow if the KPA500 is in STBY mode. The Oper button turns to normal color. Switching to STBY mode on the KPA500 itself will have the same effect.
+###### On
+Switches the KPA500 on. The button turns green. Switching the KPA500 on using the button on the device itself will have the same effect.
+###### Off
+Switches the KPA500 off. The button turns normal as all other buttons as well. Switching the KPA500 off using the button on the device itself will have the same effect.
+###### Settings
+Opens the settings windows described below
+
+### Settings Window
 

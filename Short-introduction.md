@@ -80,3 +80,4 @@ You can find an example of such a file in the code section of this repository.
 }
 
 ```
+All values of this config file correspond to the appropriate values in the settings window

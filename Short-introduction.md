@@ -1,7 +1,11 @@
 ![Screenshot](https://github.com/DM5EA/hamlib2KPA500/blob/main/kpa500_remote.0.2.0.jpeg)
 
+***
+
 ### **Disclaimer**: 
 > <mark>This program is a purely experimental version! I take no responsibility for any damage to your devices. Use this software at your own risk. Pay special attention to the output power settings of the TRX. There is no guarantee that this software will always make the correct settings on the KPA500 or the TRX!</mark>
+
+***
 
 See explanations of the two application windows below.
 

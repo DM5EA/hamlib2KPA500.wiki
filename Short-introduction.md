@@ -62,7 +62,7 @@ Defines the COM port the KPA500 is connected to. (eg /dev/ttyUSB1)
 ### Config file format
 You can find an example of such a file in the code section of this repository.
 
-```
+```json
 {
    "PWRperBand": {
       "160 m ": 20,

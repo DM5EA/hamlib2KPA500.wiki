@@ -48,6 +48,10 @@ These sliders define the TRX driving power for the KPA500 per band. The value ma
 
 #### Right part
 These 3 values define the connection to the KPA500 and to the TRX
-####### hamlib Rig ID
+###### hamlib Rig ID
 This is a numerical value showing the ID of the TRX taken from the hamlib list. You may get this list using the following command:
 ```rigctl -l```
+###### hamlib Connection
+This might either be serial device (eg /dev/ttyUSB0) or a network port in case of a rigctld is running somewhere in your local network (eg 192.168.1.1:4334). In the second case the Rig ID must be 2.
+###### KPA500 COM PORT
+Defines the COM port the KPA500 is connected to. (eg /dev/ttyUSB1)

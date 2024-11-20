@@ -55,3 +55,28 @@ This is a numerical value showing the ID of the TRX taken from the hamlib list. 
 This might either be serial device (eg /dev/ttyUSB0) or a network port in case of a rigctld is running somewhere in your local network (eg 192.168.1.1:4334). In the second case the Rig ID must be 2.
 ###### KPA500 COM PORT
 Defines the COM port the KPA500 is connected to. (eg /dev/ttyUSB1)
+
+### Config file format
+You can find an example of such a file in the code section of this repository.
+
+```
+{
+   "PWRperBand": {
+      "160 m ": 20,
+      "80 m ": 31,
+      "40 m ": 31,
+      "30 m ": 24,
+      "20 m ": 36,
+      "17 m ": 33,
+      "15 m ": 34,
+      "12 m ": 33,
+      "10 m ": 34,
+      "6 m ": 35
+   },
+   "hamlibRig": 3078,
+   "hamlibConn": "/dev/ttyUSB1",
+   "KPA500ComPort": "/dev/ttyUSB0",
+   "FanSpeed": 0
+}
+
+```

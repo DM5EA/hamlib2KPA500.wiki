@@ -5,31 +5,31 @@ Explanation of the two application windows below.
 ### Main Window
 This window mainly shows current information about the status of the KPA500. Some important data concerning the connected TRX are shown as well.
 
-##### Band (TRX) and BAND (KPA500)
+#### Band (TRX) and BAND (KPA500)
 This line shows which band is active on the TRX as well as on the KPA500. They need to be the same. If for some reason that is not the case the displayed values turn red. If the KPA500 is switched off, the band shown is "-".
 
-##### PWR 
+#### PWR 
 This is the bar graph showing the output power towards the antenna. Once the KPA500 is switched on it starts to work. It even will show the pure output power of the TRX while the KPA500 is in STBY mode. Pay attention to the right part of the bar (yellow and red). This shows that to much output power is produced and may result in emergency switch to STBY. The bar graph reflects the PWR LED strip on the device itself.
 
-##### SWR
+#### SWR
 This is the bar graph showing the SWR of the antenna. Once the KPA500 is switched on it starts to work. It even will show the SWR while the KPA500 is in STBY mode. Pay attention to the right part of the bar (yellow and red). This shows that the SWR is to bad and may result in emergency switch to STBY. The bar graph reflects the SWR LED strip on the device itself.
 
-##### Temp, HV and Cur
+#### Temp, HV and Cur
 These are status values of the temperature of the finals, the value of the high voltage and the current drawn by the PA.
 
-##### Fault
+#### Fault
 This part shows any fault signaled by the PA. In case of an hard fault the button "Reset" clears the fault. Make sure to eliminate the reason of the fault before trying to reset. The values and texts shown are as per Elecrafts manual.
 
-##### FW Rev and Ser 
+#### FW Rev and Ser 
 Those are static values shown for informational purposes only
 
-##### TRX PWR
+#### TRX PWR
 The program constantly monitors the output power of the driving TRX. As long as the KPA500 is in STBY this value should be shown in green. If the KPA500 is in OPER mode the behavior is different: Once the TRX PWR reaches 37 W the value turns yellow, if it exceeds 39 W it is shown in red. Additionally the KAP500 is switched to STBY. In this case you might not be able to bring it into OPER any more. For this to achieve use the settings window to reduce the TRX power for the particular band.
 
-##### Fan control
+#### Fan control
 This slider controls the minimum fan speed as it can be done in the settings menu of the KPA500. It two reads this value from the KPA500. So if you change it there it will be reflected in the slider as well. The setting of the slider is saved in the config file on exiting the program.
 
-##### Buttons
+#### Buttons
 ###### Oper 
 Sets the KPA500 into OPER mode. THE KPA500 needs to be switched on for this to work. The button turns green if the KPA500 is in OPER mode. The Stby button turns to normal color. Switching to OPER mode on the KPA500 it self will have the same effect.
 ###### Stby 

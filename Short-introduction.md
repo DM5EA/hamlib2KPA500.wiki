@@ -20,5 +20,19 @@ These are status values of the temperature of the finals, the value of the high 
 ##### Fault
 This part shows any fault signaled by the PA. In case of an hard fault the button "Reset" clears the fault. Make sure to eliminate the reason of the fault before trying to reset. The values and texts shown are as per Elecrafts manual.
 
+##### FW Rev and Ser 
+Those are static values shown for informational purposes only
 
+##### TRX PWR
+The program constantly monitors the output power of the driving TRX. As long as the KPA500 is in STBY this value should be shown in green. If the KPA500 is in OPER mode the behavior is different: Once the TRX PWR reaches 37 W the value turns yellow, if it exceeds 39 W it is shown in red. Additionally the KAP500 is switched to STBY. In this case you might not be able to bring it into OPER any more. For this to achieve use the settings window to reduce the TRX power for the particular band.
+
+##### Fan control
+This slider controls the minimum fan speed as it can be done in the settings menu of the KPA500. It two reads this value from the KPA500. So if you change it there it will be reflected in the slider as well. The setting of the slider is saved in the config file on exiting the program.
+
+##### Buttons
+###### Oper 
+Sets the KPA500 into OPER mode. THE KPA500 needs to be switched on for this to work. The button turns green if the KPA500 is in OPER mode. The Stby button turns to normal color. Switching to OPER mode on the KPA500 it self will have the same effect.
+###### Stby 
+Sets the KPA500 into STBY mode. THE KPA500 needs to be switched on for this to work. The button turns yellow if the KPA500 is in STBY mode. The Oper button turns to normal color. Switching to STBY mode on the KPA500 it self will have the same effect.
+  
 

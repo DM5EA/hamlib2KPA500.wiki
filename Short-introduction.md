@@ -80,4 +80,4 @@ You can find an example of such a file in the code section of this repository.
 }
 
 ```
-All values of this config file correspond to the appropriate values in the settings window
+All values of this config file correspond to the appropriate values in the settings window. The only exception is the "FanSpeed" value corresponding to the slider in the Main Window

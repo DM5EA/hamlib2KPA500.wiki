@@ -1,6 +1,9 @@
 ![Screenshot](https://github.com/DM5EA/hamlib2KPA500/blob/main/kpa500_remote.0.2.0.jpeg)
 
-Explanation of the two application windows below.
+### Disclaimer: 
+This program is a purely experimental version! I take no responsibility for any damage to your devices. Use this software at your own risk. Pay special attention to the output power settings of the TRX. There is no guarantee that this software will always make the correct settings on the KPA500 or the TRX!
+
+See explanations of the two application windows below.
 
 ### Main Window
 This window mainly shows current information about the status of the KPA500. Some important data concerning the connected TRX are shown as well.
@@ -80,4 +83,5 @@ You can find an example of such a file in the code section of this repository.
 }
 
 ```
-All values of this config file correspond to the appropriate values in the settings window. The only exception is the "FanSpeed" value corresponding to the slider in the Main Window
+All values of this config file correspond to the appropriate values in the settings window. The only exception is the "FanSpeed" value corresponding to the slider in the Main Window.
+
